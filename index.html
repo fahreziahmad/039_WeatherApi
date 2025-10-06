@@ -117,5 +117,14 @@
           $("#longitude").text(data.location.lon);
           $("#latitude").text(data.location.lat);
         },
+         error: function (error) {
+          alert("Gagal mengambil data. Pastikan nama kota benar!");
+          console.log(error);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
 
 
