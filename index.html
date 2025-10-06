@@ -97,3 +97,11 @@
   <script>
     const API_KEY = "c376ca5ab6dc462093a41109250610";
 
+      $("#btnCari").click(function () {
+      const lokasi = $("#inputLokasi").val().trim();
+      if (lokasi === "") {
+        alert("Masukkan nama kota terlebih dahulu!");
+        return;
+      }
+
+
