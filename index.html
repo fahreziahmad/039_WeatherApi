@@ -7,7 +7,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
     integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
     crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    
+
      <style>
     body {
       font-family: 'Poppins', sans-serif;
@@ -75,4 +75,25 @@
     }
   </style>
 </head>
+<body>
+  <h1>🌤️ Informasi Cuaca</h1>
+  <div>
+    <input type="text" id="inputLokasi" placeholder="Masukkan nama kota...">
+    <button id="btnCari">Cari</button>
+  </div>
+
+  <div class="weather-card" id="cuacaCard" style="display:none;">
+    <h2 id="lokasi"></h2>
+    <div class="info">
+      <p>🌍 Negara: <span id="negara"></span></p>
+      <p>🏙️ Provinsi: <span id="provinsi"></span></p>
+      <p>📍 Kecamatan: <span id="kecamatan"></span></p>
+      <p>🌡️ Suhu: <span id="suhu"></span> °C</p>
+      <p>🧭 Longitude: <span id="longitude"></span></p>
+      <p>🧭 Latitude: <span id="latitude"></span></p>
+    </div>
+  </div>
+
+  <script>
+    const API_KEY = "c376ca5ab6dc462093a41109250610";
 
